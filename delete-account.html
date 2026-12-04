@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Deletion — Jewellery Inventory (TechScan Solutions)</title>
+  <style>
+    :root {
+      --bg: #f8f6f0;
+      --surface: #ffffff;
+      --text: #1c1b1f;
+      --muted: #5f6368;
+      --navy: #16203b;
+      --danger: #ba1a1a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 36px 24px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #f9c400;
+      margin-bottom: 6px;
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .meta { font-size: 14px; color: #cbd5e1; }
+    main {
+      background: var(--surface);
+      max-width: 760px;
+      margin: 28px auto 48px;
+      padding: 32px 26px;
+      border-radius: 14px;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--navy);
+    }
+    h2:first-of-type { margin-top: 0; }
+    ol, ul { padding-left: 20px; }
+    li { margin-bottom: 8px; font-size: 15px; }
+    p { font-size: 15px; }
+    .box {
+      background: #f5f3ec;
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      background: var(--navy);
+      color: #f9c400;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+    a { color: #855400; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">TechScan Solutions</div>
+      <h1>Delete Account — Jewellery Inventory</h1>
+      <div class="meta">App Package: com.playstore.jewelleryinventory</div>
+    </div>
+  </header>
+
+  <main>
+    <h2>Option 1: Delete Directly Inside the App (Instant)</h2>
+    <ol>
+      <li>Open <strong>Jewellery Inventory</strong> on your Android device and ensure you are connected to the internet.</li>
+      <li>Tap the <strong>Settings</strong> tab in the bottom navigation bar.</li>
+      <li>Under the <strong>Showroom Account</strong> section, tap <strong>Delete Account</strong>.</li>
+      <li>Optionally select a reason, type <strong>DELETE</strong> to confirm, and complete password verification if prompted.</li>
+    </ol>
+
+    <h2>Option 2: Request Account Deletion via Web / Email (Without the App)</h2>
+    <p>
+      If you have uninstalled the app or cannot sign in, you can request manual account deletion by emailing our support team from your registered email address:
+    </p>
+    <div class="box">
+      <strong>Support Email:</strong> <a href="mailto:ashish.jha@techscansolutions.in">ashish.jha@techscansolutions.in</a><br />
+      <strong>Phone / WhatsApp:</strong> +91 78883 20078<br />
+      <strong>Required Details:</strong> Your registered email address, showroom name, and phone number.<br />
+      <strong>Processing Time:</strong> Web/email deletion requests are verified and processed within 7 business days.<br />
+      <a class="btn" href="mailto:ashish.jha@techscansolutions.in?subject=Account%20Deletion%20Request%20-%20Jewellery%20Inventory&body=Please%20permanently%20delete%20my%20Jewellery%20Inventory%20account.%0A%0ARegistered%20Email%3A%20%0ARegistered%20Phone%3A%20%0AShowroom%20Name%3A%20">Email Deletion Request</a>
+    </div>
+
+    <h2>Data Deleted vs. Data Retained</h2>
+    <ul>
+      <li><strong>Deleted Immediately:</strong> Your Firebase Authentication login account and your active showroom user profile in our <code>users</code> database collection are permanently removed.</li>
+      <li><strong>Retained Security &amp; Audit Log:</strong> To prevent repeated 30-day free-trial abuse, track license keys, and preserve security/audit integrity, we retain a deletion audit log containing your registered showroom name, email address, phone number, device ID, license/trial status, and deletion timestamp in our restricted audit records.</li>
+      <li><strong>Local Phone Storage:</strong> Offline inventory data saved on your mobile phone remains under your control locally and is cleared if you uninstall the app or clear app storage.</li>
+    </ul>
+
+    <p style="margin-top: 24px;">
+      Read our full <a href="privacy-policy.html">Privacy Policy</a>.
+    </p>
+  </main>
+</body>
+</html>
