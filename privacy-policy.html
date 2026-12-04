@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Jewellery Inventory (TechScan Solutions)</title>
+  <style>
+    :root {
+      --bg: #f8f6f0;
+      --surface: #ffffff;
+      --text: #1c1b1f;
+      --muted: #5f6368;
+      --accent: #c69200;
+      --navy: #16203b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 40px 24px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #f9c400;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .meta {
+      font-size: 14px;
+      color: #cbd5e1;
+    }
+    main {
+      background: var(--surface);
+      max-width: 820px;
+      margin: 28px auto 48px;
+      padding: 36px 28px;
+      border-radius: 14px;
+    }
+    h2 {
+      margin-top: 32px;
+      margin-bottom: 10px;
+      font-size: 19px;
+      color: var(--navy);
+    }
+    h2:first-of-type { margin-top: 0; }
+    p, li {
+      font-size: 15px;
+      color: #2b2a2f;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    .callout {
+      background: #fdf8e8;
+      padding: 16px 18px;
+      border-radius: 10px;
+      margin: 16px 0;
+    }
+    a {
+      color: #855400;
+      font-weight: 600;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      padding: 0 20px 36px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">TechScan Solutions</div>
+      <h1>Privacy Policy — Jewellery Inventory</h1>
+      <div class="meta">Package ID: com.playstore.jewelleryinventory &nbsp;|&nbsp; Effective Date: December 4, 2026</div>
+    </div>
+  </header>
+
+  <main>
+    <h2>1. Overview</h2>
+    <p>
+      This Privacy Policy describes how <strong>TechScan Solutions</strong> ("we", "our", or "us") collects, uses, stores, and protects information when you use the <strong>Jewellery Inventory</strong> mobile application (the "App").
+    </p>
+
+    <h2>2. Information We Collect</h2>
+    <ul>
+      <li><strong>Account &amp; Showroom Details:</strong> When you create an account or sign in with Email/Password or Google Sign-In, we collect your showroom or owner name, email address, phone number, and authentication identifier (UID).</li>
+      <li><strong>Device &amp; Licensing Identifiers:</strong> We generate and collect an app/device identifier (<code>deviceId</code>) solely to manage your 30-day evaluation trial, validate offline cryptographic license keys, and prevent duplicate trial abuse.</li>
+      <li><strong>Inventory Data &amp; Photos (Local Device Storage):</strong> Jewellery item records, weights, karat values, barcodes/EPC codes, Excel imports/exports, and item photos are stored locally on your device using Room SQLite storage.</li>
+      <li><strong>Camera Access:</strong> The App requests camera permission solely to scan item barcodes and QR codes in real time using on-device processing (Google ML Kit) and to capture optional item photos. Live camera frames are never recorded or uploaded to our servers.</li>
+    </ul>
+
+    <h2>3. How We Use Information</h2>
+    <ul>
+      <li>To authenticate showroom owners and maintain account access and subscription/trial status.</li>
+      <li>To validate enterprise licenses and bind activation keys to authorized devices.</li>
+      <li>To respond to customer support, sales, or RFID hardware inquiries initiated directly by you via WhatsApp, phone, or email.</li>
+      <li>To prevent fraud, unauthorized redistribution, and repeated free-trial abuse.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <p>The App uses the following trusted services strictly to provide authentication, database sync, and on-device scanning:</p>
+    <ul>
+      <li><strong>Google Firebase Authentication &amp; Cloud Firestore:</strong> Used for secure user sign-in, session management, and showroom license synchronization.</li>
+      <li><strong>Google Sign-In / Credential Manager:</strong> Used for one-tap Google authentication when selected by the user.</li>
+      <li><strong>Google ML Kit Barcode Scanning (On-Device):</strong> Processes barcodes locally on your device without sending images to external servers.</li>
+    </ul>
+
+    <h2>5. Account Deletion &amp; Data Retention</h2>
+    <p>
+      You may permanently delete your account at any time directly inside the App via <strong>Settings → Delete Account</strong>, or by submitting a request through our <a href="delete-account.html">Account Deletion Request Page</a>.
+    </p>
+    <div class="callout">
+      <strong>What is deleted vs. retained upon account deletion:</strong>
+      <ul>
+        <li><strong>Immediately Deleted:</strong> Your active login credentials (Firebase Authentication account) and active user profile document (<code>users</code> collection) are permanently deleted, and you can no longer sign in with that deleted account.</li>
+        <li><strong>Retained Security &amp; Audit Records:</strong> To prevent free-trial abuse, verify licensing history, and maintain security/audit compliance, we retain a deletion audit log (containing your showroom name, email address, phone number, device ID, license/trial status, deletion timestamp, and optional exit reason) in our restricted audit records.</li>
+        <li><strong>Local Inventory Data:</strong> Jewellery stock items stored locally on your phone are not erased automatically unless you uninstall the App or clear App storage.</li>
+      </ul>
+    </div>
+
+    <h2>6. Data Security</h2>
+    <p>
+      All communication with Firebase Authentication and Cloud Firestore is encrypted in transit using HTTPS/TLS. Device license keys are cryptographically verified locally using RSA public-key signatures.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Jewellery Inventory is a business-to-business (B2B) store management application designed strictly for retail jewellers and staff. It is not directed at children under 13 (or the applicable age of digital consent).
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Updates will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, data practices, or account deletion, contact us at:<br />
+      <strong>TechScan Solutions</strong><br />
+      Email: <a href="mailto:ashish.jha@techscansolutions.in">ashish.jha@techscansolutions.in</a><br />
+      Phone / WhatsApp: <a href="tel:+917888320078">+91 78883 20078</a>
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 TechScan Solutions. All rights reserved.
+  </footer>
+</body>
+</html>
